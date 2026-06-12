@@ -27,13 +27,13 @@ I created this two page Dashboard to explore the data job market. It features a 
 
 ![Data Jobs Dashboard](/images/Data%20Jobs%20Dashboard.png)
 
-This showcases key KPSs like total job count, median salaries, , and top job titles to give a quick understanding of what's happening in the job market. 
+This showcases key KPIs like total job count, median salaries, , and top job titles to give a quick understanding of what's happening in the job market. 
 
-### Page 2:  Job Titlr Drill Through
+### Page 2:  Job Title Drill Through
 
 ![Job Title Drill Through](/images/Job%20Title%20Drill%20Through.png)
 
-This is the deep dive page. From the main dashboard, this drill through displays specific details for a single job title, including salary ranges, work -from -home stats, top hiring platforms , an global map of job locations. 
+This is the deep dive page. From the main dashboard, this drill through displays specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms , and a global map of job locations. 
 
 ## Conclusion
 This Dashboard showcases how Power BI can transform raw job posting or data into a powerful tool for any analysis. 
