@@ -1,40 +1,47 @@
-# Data Jobs Dashboard with Power BI
+# My PowerBI Dashboard Portfolio
 
 
+This repository is a collection of PowerBI dashboards that I have developed to track my journey from foundation to advanced interactive analyses, all aimed at turning data into clear, actionable insights. 
 
-## Introduction
+# Featured Dashboards
 
-I created this two page Dashboard to explore the data job market. It features a high level summary page and detailed drill-through page for specific job titles, offering a broad look at market trends and compensation
+Each of the dashboards has its own dedicated README with more details on the build process and specific features.
 
-## Key PowerBI Skills Utilized:
+## Data Jobs Dasboard V1
 
--   **⚙️ Data Transformation (ETL) with Power Query:** Cleaned, shaped, and prepared the raw data for analysis by handling blanks, changing data types, and creating new columns.
--   **🧮 Implicit Measures:** Formulated measures to derive key insights and KPIs like `Median Yearly Salary` and `Job Count`.
--   **📊 Core Charts:** Utilized **Column, Bar, Line,** and **Area Charts** to compare job counts and track trends over time.
--   **🗺️ Geospatial Analysis:** Leveraged **Map Charts** to visualize the global distribution of jobs.
--   **🔢 KPI Indicators & Tables:** Used **Cards** to display key metrics and **Tables** to provide granular, sortable data.
--   **🎨 Dashboard Design:** Designed an intuitive and visually appealing layout, exploring both common and uncommon chart types to best tell the data story.
--   **🖱️ Interactive Reporting:**
-    -   **Slicers:** To dynamically filter the report by Job Title.
-    -   **Buttons & Bookmarks:** To create a seamless navigation experience.
-    -   **Drill-Through:** To navigate from a high-level summary to a contextual, detailed view.
+![Data Jobs Dashboard](/images/Project%201.png)
 
-## Dashboard Overview
+**Key PowerBI Skills Utilized:**
+* Dashboard Layout & Design
+* Power Query (ETL & Data Shaping)
+* Basic Data Modeling (Table Relationships)
+* Implicit Measures & Standard Aggregations
+* Core Charts (Bar, Line, Area, Column)
+* Map Visualizations for Geospatial Data
+* KPI Cards & Detailed Data Tables
+* Interactive Slicers for Filtering
+* Buttons & Bookmarks for Page Navigation
+* Drill-Through Functionality
 
-*This report is split into two distinct pages to provide both a high-level summary and  detailed analysis.*
+[**View Full Project 1 Details (README)**](/Data_Jobs_v1/README.md)
 
-### Page 1: High_Level Market View
+## Data Jobs Dashboard (V2- Single-Page Focus)
+![Data Jobs Dashboard V2](/images/Project%202.png)
 
-![Data Jobs Dashboard](/images/Data%20Jobs%20Dashboard.png)
 
-This showcases key KPIs like total job count, median salaries, , and top job titles to give a quick understanding of what's happening in the job market. 
+**Key PowerBI Skills Utilised (demonstrating progression):**
+* Advanced Dashboard Design (single-page UX and optimization)
+* Complex Power Query Transformations
+* Star Schema Data Modeling principles
+* Explicit DAX Measures (e.g., 'CALCULATE', context modifiers)
+* Dynamic Visualizations (driven by parameters/ slicers)
+* Field & Numeric Parameter Implementation for 'what-if' analysis
+* Enhanced geospatial insights
+* Advanced Card visualizations
+* Optimised Slicers & Advanced filtering techniques
+* Report Performance Considerations
+[**View Full Project 2 details(README)**](/Data_Jobs_v2/README.md)
 
-### Page 2:  Job Title Drill Through
-
-![Job Title Drill Through](/images/Job%20Title%20Drill%20Through.png)
-
-This is the deep dive page. From the main dashboard, this drill through displays specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms , and a global map of job locations. 
-
-## Conclusion
-This Dashboard showcases how Power BI can transform raw job posting or data into a powerful tool for any analysis. 
-
+---
+## About This Portfolio
+Each dashboard linked above has its own detailed 'README.md' file within its own respective folder. These offer deeper insights into the project objectives, data sources, specific PowetBI techniques employed , and a close look at the dashboard build.
